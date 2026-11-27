@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ăn Gì Sài Gòn — Food tour Hàn · Hoa · Việt</title>
+  <meta name="description" content="Sổ tay ăn uống Sài Gòn: 9 quán Hàn, Hoa, Việt kèm hình ảnh, địa chỉ và chỉ đường Google Maps." />
+  <meta name="theme-color" content="#F4EDE1" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Ăn Gì Sài Gòn" />
+  <meta property="og:title" content="Ăn Gì Sài Gòn — Food tour Hàn · Hoa · Việt" />
+  <meta property="og:description" content="9 quán ngon, 3 nền ẩm thực, một Sài Gòn — ảnh món, địa chỉ và chỉ đường Google Maps." />
+  <!-- Khi deploy nên đổi og:image thành URL tuyệt đối (https://ten-mien/assets/img/khoqua/1.webp) -->
+  <meta property="og:image" content="assets/img/khoqua/1.webp" />
+  <meta property="og:image:alt" content="Khổ qua, cà tím và ớt nhồi chả cá chan nước sốt" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, "js");</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C6371F'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='30' fill='%23F4EDE1'%3E%C4%82%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/img/thieuky/1-sm.webp" media="(max-width: 899px)" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Màn mở đầu -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__word"><span>Ăn</span></span>
+      <span class="loader__word"><span>gì</span></span>
+      <span class="loader__word loader__word--accent"><span>Sài&nbsp;Gòn?</span></span>
+    </div>
+  </div>
+  <script>
+    /* Loader: bỏ qua khi có deep link (#han, #<slug>…) hoặc giảm chuyển động;
+       và không bao giờ che trang quá 2.5s, kể cả khi JS chính tải lỗi. */
+    (function () {
+      var b = document.body, l = b.querySelector(".loader");
+      if (!l) return;
+      if (location.hash.length > 1 || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+        l.parentNode.removeChild(l);
+        return;
+      }
+      b.classList.add("is-loading");
+      setTimeout(function () {
+        b.classList.remove("is-loading");
+        var x = document.querySelector(".loader");
+        if (x) x.parentNode.removeChild(x);
+      }, 2500);
+    })();
+  </script>
+
+  <a class="skip" href="#quan">Bỏ qua tới danh sách quán</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Ăn Gì Sài Gòn — về đầu trang">
+      <span class="brand__mark">Ă</span>
+      <span class="brand__text">Ăn Gì <em>Sài Gòn</em></span>
+    </a>
+    <span class="topbar__meta">Sổ tay ăn uống · 2026</span>
+  </header>
+
+  <!-- Thanh chọn ẩm thực: dưới đáy trên mobile, trên đầu ở desktop -->
+  <nav class="dock" aria-label="Chọn nền ẩm thực" data-active="top">
+    <span class="dock__pill" aria-hidden="true"></span>
+    <a class="dock__link" href="#han" data-target="han">Hàn</a>
+    <a class="dock__link" href="#hoa" data-target="hoa">Hoa</a>
+    <a class="dock__link" href="#viet" data-target="viet">Việt</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow" data-reveal>Food tour TP. Hồ Chí Minh</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Lựa quán</span></span>
+          <span class="line"><span>ăn <em>ngon</em></span></span>
+        </h1>
+        <ul class="hero__stats" data-reveal>
+          <li><strong data-stat="han">03</strong><span>quán Hàn</span></li>
+          <li><strong data-stat="hoa">03</strong><span>quán Hoa</span></li>
+          <li><strong data-stat="viet">03</strong><span>quán Việt</span></li>
+        </ul>
+        <a class="btn btn--ink hero__cta" href="#quan" data-reveal>
+          Xem danh sách quán
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0 6-6m-6 6-6-6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero__collage" aria-hidden="true">
+        <figure class="tile tile--a" data-speed="-0.12"><img src="assets/img/thieuky/1-sm.webp" srcset="assets/img/thieuky/1-sm.webp 640w, assets/img/thieuky/1.webp 1280w" sizes="(min-width: 900px) 24vw, 50vw" alt="" /></figure>
+        <figure class="tile tile--b" data-speed="0.10"><img src="assets/img/hacao/1-sm.webp" srcset="assets/img/hacao/1-sm.webp 640w, assets/img/hacao/1.webp 1280w" sizes="(min-width: 900px) 20vw, 42vw" alt="" /></figure>
+        <figure class="tile tile--c" data-speed="-0.05"><img src="assets/img/kokoria/1-sm.webp" srcset="assets/img/kokoria/1-sm.webp 640w, assets/img/kokoria/1.webp 1280w" sizes="(min-width: 900px) 22vw, 46vw" alt="" /></figure>
+        <figure class="tile tile--d" data-speed="0.16"><img src="assets/img/bunthai/1-sm.webp" srcset="assets/img/bunthai/1-sm.webp 640w, assets/img/bunthai/1.webp 1280w" sizes="(min-width: 900px) 16vw, 34vw" alt="" /></figure>
+        <span class="stamp">Ngon<br/>· bổ ·<br/>rẻ</span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Gà sốt kem hành</span><i>✺</i><span>Tokbokki phô mai</span><i>✺</i><span>Mì khô dầu hào</span><i>✺</i><span>Khổ qua cà ớt</span><i>✺</i><span>Há cảo tôm</span><i>✺</i><span>Bún cá Châu Đốc</span><i>✺</i><span>Bún Thái</span><i>✺</i><span>Bánh khọt</span><i>✺</i>
+        <span>Gà sốt kem hành</span><i>✺</i><span>Tokbokki phô mai</span><i>✺</i><span>Mì khô dầu hào</span><i>✺</i><span>Khổ qua cà ớt</span><i>✺</i><span>Há cảo tôm</span><i>✺</i><span>Bún cá Châu Đốc</span><i>✺</i><span>Bún Thái</span><i>✺</i><span>Bánh khọt</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- Các nhóm ẩm thực + thẻ quán được render từ assets/js/data.js -->
+    <div id="quan" class="places" tabindex="-1" style="outline: none">
+      <noscript>
+        <p style="margin: 40px var(--gutter, 20px) 0; padding: 18px 20px; border-radius: 14px; background: #ebe1d1; font-size: 15px; line-height: 1.6;">
+          Danh sách quán, ảnh và nút chỉ đường được hiển thị bằng JavaScript.
+          Bạn hãy bật JavaScript trong trình duyệt rồi tải lại trang để xem 9 quán Hàn · Hoa · Việt nhé.
+        </p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__big">Lựa quán <em>thoai</em></p>
+  </footer>
+
+  <!-- Xem ảnh toàn màn hình -->
+  <dialog class="lightbox" aria-label="Xem ảnh" data-lenis-prevent>
+    <div class="lightbox__bar">
+      <p class="lightbox__title"></p>
+      <span class="lightbox__count"></span>
+      <button class="iconbtn lightbox__close" type="button" aria-label="Đóng">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox__track" tabindex="0"></div>
+    <button class="iconbtn lightbox__nav lightbox__nav--prev" type="button" aria-label="Ảnh trước">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="iconbtn lightbox__nav lightbox__nav--next" type="button" aria-label="Ảnh sau">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <p class="lightbox__caption"></p>
+  </dialog>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
