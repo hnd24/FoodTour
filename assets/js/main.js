@@ -58,7 +58,7 @@
   const mapsUrl = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
   /* ---------------------------------------------------------------- render */
-  function cardHTML(p, n, isFeature) {
+  function cardHTML(p, n, isFeature, isEnd = false) {
     const c = CUISINES.find((x) => x.id === p.cuisine) || {};
     const photos = photosOf(p);
     const multi = photos.length > 1;
@@ -111,7 +111,7 @@
     const first = photos[0] || {};
     const firstKind = kindLabel(first);
 
-    return `<article class="card${isFeature ? " card--feature" : ""}" id="${slug}" data-slug="${slug}">
+    return `<article class="card${isFeature ? " card--feature" : ""}${isEnd ? " card--end" : ""}" id="${slug}" data-slug="${slug}">
       <div class="card__gallery">
         <div class="card__media" role="region" aria-roledescription="băng chuyền ảnh" aria-label="Ảnh ${esc(p.name)}">
           <div class="card__track" data-lenis-prevent-horizontal>${slides}</div>
@@ -164,7 +164,7 @@
           <h2 class="cuisine__name" id="h-${esc(c.id)}"><span>${esc(c.name)}</span></h2>
           <p class="cuisine__blurb">${esc(c.blurb)}</p>
         </header>
-        <div class="cuisine__grid">${list.map((p, i) => cardHTML(p, i + 1, i === 0)).join("")}</div>
+        <div class="cuisine__grid">${list.map((p, i) => cardHTML(p, i + 1, i === 0 || (i === list.length - 1 && i % 2 === 1), i === list.length - 1 && i % 2 === 1)).join("")}</div>
       </section>`;
     }).join("");
 

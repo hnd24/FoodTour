@@ -1,6 +1,6 @@
 # Ăn Gì Sài Gòn
 
-Sổ tay ăn uống nhỏ cho TP. Hồ Chí Minh: **9 quán** chia theo 3 nền ẩm thực **Hàn · Hoa · Việt**.
+Sổ tay ăn uống nhỏ cho TP. Hồ Chí Minh: **10 quán** chia theo 3 nền ẩm thực **Hàn · Hoa · Việt**.
 Mỗi quán có ảnh (vuốt / thumbnail / xem toàn màn hình), món nổi bật, giá, giờ mở cửa và nút
 **Mở Google Maps** cho từng chi nhánh có địa chỉ.
 

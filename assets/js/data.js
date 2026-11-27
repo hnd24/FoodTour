@@ -198,6 +198,36 @@ window.PLACES = [
       url: "https://www.grab.com/vn/en/food-blog/talk-of-the-town/tphcm-xe-ha-cao-gia-truyen-hon-20-nam-o-khu-cho-lon/",
     },
   },
+  {
+    slug: "phanh",
+    cuisine: "hoa",
+    name: "Há Cảo Phánh",
+    tagline: "Xe há cảo trong chung cư",
+    desc: "Xe hàng gia truyền của người Hoa nằm trong khu chung cư Nguyễn Trãi, bán từ năm 1993. Há cảo vỏ mỏng nhân tôm thịt, xíu mại, bánh xếp hẹ; món tủ là hoành thánh lá nước dùng thanh, ngoài ra còn bánh bột, mì xào.",
+    dishes: ["Hoành thánh lá", "Há cảo hẹ – thịt", "Xíu mại", "Bánh xếp", "Mì xào"],
+    price: "bình dân, ~10k – 12k / phần",
+    hours: "khoảng 7:00 – 18:00",
+    branches: [
+      {
+        address: "12 Lô B, Chung cư Nguyễn Trãi, P. An Đông (Quận 5 cũ), TP.HCM",
+        query: "Há Cảo Phánh, Lô B Chung cư Nguyễn Trãi, An Đông, Hồ Chí Minh",
+      },
+    ],
+    photos: [
+      { alt: "Nồi hấp đầy há cảo, xíu mại và bánh xếp hẹ", kind: "food" },
+      { alt: "Hai mẹ con chủ quán bên xe há cảo", kind: "space" },
+      { alt: "Quầy xe với mì, rau hẹ và các nồi nguyên liệu", kind: "space" },
+      { alt: "Nồi hoành thánh lá đang sôi", kind: "food" },
+      { alt: "Hai tô hoành thánh lá cùng tương ớt", kind: "food" },
+      { alt: "Há cảo chấm tương ớt bên ly nước", kind: "food" },
+      { alt: "Gắp mì xào với cải và đậu phộng", kind: "food" },
+      { alt: "Mâm món đồng giá: mì xào, bánh đúc, há cảo", kind: "food" },
+    ],
+    credit: {
+      label: "GrabFood Blog (@foodholicvn)",
+      url: "https://www.grab.com/vn/food-blog/merchant-story/tp-hcm-dong-gia-10k-mon-nguoi-hoa-no-ne-ca-ngay/",
+    },
+  },
 
   /* ───────────── VIỆT ───────────── */
   {

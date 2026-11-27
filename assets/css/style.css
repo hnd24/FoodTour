@@ -697,6 +697,9 @@ em { font-style: italic; }
   .card--feature .branch .btn--map { grid-column: 2; grid-row: auto; margin-left: 0; }
   .cuisine:nth-of-type(even) .card--feature .card__gallery,
   .cuisine:nth-of-type(even) .card--feature > .card__media { order: 2; }
+  /* thẻ lẻ cuối nhóm cũng nằm ngang, ảnh đặt ngược phía với thẻ đầu */
+  .cuisine:nth-of-type(odd) .card--end .card__gallery { order: 2; }
+  .cuisine:nth-of-type(even) .card--end .card__gallery { order: 0; }
 
   .card__thumb { width: 64px; height: 64px; }
 
